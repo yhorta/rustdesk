@@ -54,7 +54,7 @@ def nombre():
 def acerca_de():
     """Marca en la pantalla Acerca de, conservando el crédito y copyright originales."""
     texto = (r"'RemoteStics es una marca de Stics Consultores.\n'"
-             r" 'Basado en RustDesk. Código fuente: https://github.com/yhorta/rustdesk\n\n'"
+             r" 'Versión de RustDesk modificada por Stics Consultores (2026). Código fuente: https://github.com/yhorta/rustdesk\n\n'"
              r" 'Copyright © ${DateTime")
     reemplazar("flutter/lib/desktop/pages/desktop_setting_page.dart",
                r"'Copyright © \$\{DateTime", texto)
